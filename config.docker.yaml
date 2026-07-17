@@ -1,0 +1,19 @@
+server:
+  addr: ":8080"
+
+log:
+  level: "info"
+  path: "logs/easy-redirect-app.log"
+  max_size: 10         # 单个文件最大大小 (MB)
+  max_backups: 5       # 保留文件数量
+  max_age: 7           # 保留天数
+  compress: true       # 是否压缩旧日志
+
+db:
+  # 将 localhost 修改为 mysql 容器名 easy-redirect-mysql
+  dsn: "root:uKfBUMRT1xqEgFUi@tcp(easy-redirect-mysql:3306)/easy_redirect?charset=utf8mb4&parseTime=True&loc=Local"
+
+redis:
+  # 将 localhost 修改为 redis 容器名 easy-redirect-redis
+  addr: "easy-redirect-redis:6379"
+  password: ""
